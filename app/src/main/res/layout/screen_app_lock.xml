@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/screenAppLock"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/app_lock_bg"
+    android:fillViewport="true"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingTop="40dp"
+        android:paddingBottom="28dp">
+
+        <ImageView
+            android:layout_width="62dp"
+            android:layout_height="62dp"
+            android:background="@drawable/app_badge_bg"
+            android:contentDescription="@null"
+            android:padding="14dp"
+            android:src="@drawable/ic_plane"
+            app:tint="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="SMS Forward"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Enter your 6-digit PIN"
+            android:textColor="#B8CEF5"
+            android:textSize="14sp" />
+
+        <!-- 6 PIN Dots -->
+        <LinearLayout
+            android:id="@+id/llLockDots"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/lockDot0"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginHorizontal="8dp"
+                android:contentDescription="@null"
+                android:src="@drawable/pin_dot_lock_empty" />
+
+            <ImageView
+                android:id="@+id/lockDot1"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginHorizontal="8dp"
+                android:contentDescription="@null"
+                android:src="@drawable/pin_dot_lock_empty" />
+
+            <ImageView
+                android:id="@+id/lockDot2"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginHorizontal="8dp"
+                android:contentDescription="@null"
+                android:src="@drawable/pin_dot_lock_empty" />
+
+            <ImageView
+                android:id="@+id/lockDot3"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginHorizontal="8dp"
+                android:contentDescription="@null"
+                android:src="@drawable/pin_dot_lock_empty" />
+
+            <ImageView
+                android:id="@+id/lockDot4"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginHorizontal="8dp"
+                android:contentDescription="@null"
+                android:src="@drawable/pin_dot_lock_empty" />
+
+            <ImageView
+                android:id="@+id/lockDot5"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_marginHorizontal="8dp"
+                android:contentDescription="@null"
+                android:src="@drawable/pin_dot_lock_empty" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvLockError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:minHeight="20dp"
+            android:textColor="#FCA5A5"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <!-- Custom 3x4 Circular Keypad -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/lockKey1"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="1" />
+
+                <Button
+                    android:id="@+id/lockKey2"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="2" />
+
+                <Button
+                    android:id="@+id/lockKey3"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="3" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/lockKey4"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="4" />
+
+                <Button
+                    android:id="@+id/lockKey5"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="5" />
+
+                <Button
+                    android:id="@+id/lockKey6"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="6" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/lockKey7"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="7" />
+
+                <Button
+                    android:id="@+id/lockKey8"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="8" />
+
+                <Button
+                    android:id="@+id/lockKey9"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="9" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="10dp" />
+
+                <Button
+                    android:id="@+id/lockKey0"
+                    style="@style/LockKeypadButton"
+                    android:layout_margin="10dp"
+                    android:text="0" />
+
+                <ImageButton
+                    android:id="@+id/lockKeyBack"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/keypad_lock_circle"
+                    android:contentDescription="Backspace"
+                    android:padding="22dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/ic_backspace"
+                    app:tint="#FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLockForgotPin"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Forgot PIN? Reset App"
+            android:textColor="#93C5FD" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="120dp"
+    android:viewportWidth="240"
+    android:viewportHeight="120">
+    <!-- Phone body -->
+    <path
+        android:fillColor="#E3EDFF"
+        android:strokeColor="#3B82F6"
+        android:strokeWidth="2.5"
+        android:pathData="M88,16 L152,16 C158,16 162,20 162,26 L162,96 C162,102 158,106 152,106 L88,106 C82,106 78,102 78,96 L78,26 C78,20 82,16 88,16 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M86,28 L154,28 L154,94 L86,94 Z" />
+    <!-- Left SMS Bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#2563EB"
+        android:strokeWidth="2"
+        android:pathData="M24,42 L72,42 C76,42 79,45 79,49 L79,71 C79,75 76,78 72,78 L42,78 L32,86 L34,78 L24,78 C20,78 17,75 17,71 L17,49 C17,45 20,42 24,42 Z" />
+    <path android:fillColor="#2563EB" android:pathData="M34,60 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#2563EB" android:pathData="M48,60 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path android:fillColor="#2563EB" android:pathData="M62,60 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <!-- Center Arrow -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M104,58 L128,58 L128,52 L139,61 L128,70 L128,64 L104,64 Z" />
+    <!-- Right Telegram Circle -->
+    <path
+        android:fillColor="#1D9BF0"
+        android:pathData="M196,60 m-26,0 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M209,49 L182,59.5 C180.5,60.1 180.5,61.6 182.1,62.1 L189,64.3 L191.6,72.2 C191.9,73.1 193.1,73.4 193.8,72.7 L197.6,68.8 L204.7,74 C205.6,74.7 206.9,74.2 207.2,73.1 L211,50.8 C211.3,49.4 210.1,48.5 209,49 Z" />
+</vector>

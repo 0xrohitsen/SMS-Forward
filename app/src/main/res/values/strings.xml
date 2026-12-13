@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Forward</string>
+    <string name="privacy_notice_body">• SMS and Telegram groups are NOT end-to-end encrypted. Mobile carriers and Telegram may retain messages, and all members of your target Telegram group can read forwarded texts.\n• Only use this app on devices and messages you own and are authorized to access.\n• No incoming SMS history is stored inside this app.\n• App PIN cannot stop OS uninstall, force-stop, or access to your default SMS app. There is no master PIN or recovery backdoor; forgetting your PIN requires a full destructive reset.</string>
+</resources>

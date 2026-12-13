@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_bg">#1677FF</color>
+    <color name="bg_screen">#F2F6FC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="border_card">#E3EAF5</color>
+    <color name="bg_input">#F7F9FD</color>
+    <color name="bg_info_banner">#EAF2FF</color>
+    <color name="bg_success_banner">#E7F8EE</color>
+    <color name="bg_error_banner">#FEECEC</color>
+
+    <color name="text_primary">#0B1736</color>
+    <color name="text_secondary">#5A6B89</color>
+
+    <color name="accent_blue">#1677FF</color>
+    <color name="accent_primary">#1677FF</color>
+    <color name="accent_container">#E8F1FF</color>
+    <color name="accent_on_primary">#FFFFFF</color>
+
+    <color name="tint_blue">#1677FF</color>
+    <color name="tint_blue_bg">#E8F1FF</color>
+    <color name="tint_green">#16A34A</color>
+    <color name="tint_green_bg">#DCFCE7</color>
+    <color name="tint_purple">#6366F1</color>
+    <color name="tint_purple_bg">#EDE9FE</color>
+    <color name="tint_amber">#D97706</color>
+    <color name="tint_amber_bg">#FEF3C7</color>
+    <color name="tint_red">#DC2626</color>
+    <color name="tint_red_bg">#FEE2E2</color>
+
+    <color name="success_primary">#16A34A</color>
+    <color name="danger_primary">#DC2626</color>
+
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="nav_active_bg">#E8F1FF</color>
+    <color name="nav_active_text">#1677FF</color>
+    <color name="nav_inactive_text">#5A6B89</color>
+
+    <color name="keypad_light_bg">#FFFFFF</color>
+    <color name="keypad_light_stroke">#D8E2F0</color>
+</resources>

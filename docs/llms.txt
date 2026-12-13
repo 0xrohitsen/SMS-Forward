@@ -1,0 +1,46 @@
+# SMS Forward
+
+> Open-source, privacy-first, event-driven Android SMS & OTP forwarder (Dual-SIM SMS + Telegram Bot) for Android 14 and Android 15+. Zero SMS history stored on disk, Android Keystore AES-256-GCM encryption, and optional 6-digit App Lock.
+
+## Quick Facts
+- **Package ID**: `sms.forward.ask`
+- **Latest Version**: `v1.0.0`
+- **Platform**: Android 14+ (`minSdk 34`, `targetSdk 35`)
+- **License**: MIT (Open Source)
+- **Author**: Rohit Sen (`0xrohitsen`)
+- **Official Website**: https://0xrohitsen.github.io/SMS-Forward/
+- **GitHub Repository**: https://github.com/0xrohitsen/SMS-Forward
+- **Direct APK Download (`v1.0.0`, 2.2 MB)**: https://github.com/0xrohitsen/SMS-Forward/releases/download/v1.0.0/SMS-Forward-v1.0.0.apk
+- **Releases Page**: https://github.com/0xrohitsen/SMS-Forward/releases/latest
+
+## Core Capabilities
+1. **SMS-to-SMS Forwarding**: Forwards incoming SMS from any SIM to a configured E.164 phone number via a chosen outgoing SIM (`SIM 1` or `SIM 2`), with fail-closed SIM and `subscriptionId` validation.
+2. **SMS-to-Telegram Group Forwarding**: Forwards incoming SMS as plain text to a Telegram group/chat via `https://api.telegram.org/bot<token>/sendMessage` with automatic chunk splitting (up to 4 parts × 4,000 characters).
+3. **Google Messages Independent**: Does not replace the default SMS app and does not require `READ_SMS`. Intercepts `android.provider.Telephony.SMS_RECEIVED` directly from Android Telephony, so standard SMS/OTPs forward even if Google Messages filters them as spam.
+4. **Event-Driven (No Foreground Service)**: Uses a manifest `BroadcastReceiver` (`SmsReceiver`) with `goAsync()` and an 8,000 ms deadline (`BROADCAST_DEADLINE_MS`) instead of a battery-draining persistent service.
+5. **Loop Protection**: Normalizes incoming phone numbers to E.164 and suppresses echoes matching the configured SMS destination while preserving alphanumeric sender IDs (e.g., `AD-HDFCBK`).
+6. **Zero SMS History Stored**: Stores only generic delivery status summaries (`SMS accepted by carrier`, `Telegram sent`) with `HH:mm` timestamps in `SharedPreferences`.
+7. **Security & Cryptography**:
+   - At-rest encryption: Android Keystore `AES/GCM/NoPadding` (256-bit) for `config.enc`, `pin_verifier.enc`, and `pin_state.enc`.
+   - Optional 6-Digit App Lock: `PBKDF2WithHmacSHA256` (120,000 iterations) + Keystore `HmacSHA256`, monotonic `elapsedRealtime()` + `BOOT_COUNT` brute-force cooldowns (`30s` to `600s`).
+   - OS hardening: `FLAG_SECURE`, `allowBackup="false"`, `usesCleartextTraffic="false"`, `BROADCAST_SMS` receiver guard.
+
+## Installation Steps (Android 14 / 15)
+1. Download `SMS-Forward-v1.0.0.apk` from https://github.com/0xrohitsen/SMS-Forward/releases/download/v1.0.0/SMS-Forward-v1.0.0.apk and install it.
+2. Because it is sideloaded on Android 14/15, open **Settings → Apps → SMS Forward → `⋮` → Allow restricted settings**, then grant **SMS** and **Phone** permissions.
+3. Set **App battery usage** to **Unrestricted** so background and post-reboot forwarding work reliably after unlocking the phone once.
+
+## Frequently Asked Questions
+- **Q: Does SMS Forward work without being the default SMS app?**
+  A: Yes. It works alongside Google Messages or any default SMS app without needing `READ_SMS`.
+- **Q: Does it work after a mobile reboot?**
+  A: Yes. After rebooting, unlock the phone's lockscreen once and Android wakes SMS Forward automatically whenever an SMS arrives.
+- **Q: Does it store or upload my SMS history to a server?**
+  A: No. There is no developer backend, no database, and no SMS history stored. Messages go straight from your phone to your chosen SMS recipient or Telegram Bot API.
+- **Q: Does it forward RCS chats?**
+  A: No. Android's `SMS_RECEIVED` broadcast only fires for carrier SMS (such as bank OTPs and text messages), not internet-based RCS chats.
+
+## Technical Documentation
+- [Master Project Context](https://github.com/0xrohitsen/SMS-Forward/blob/main/PROJECT_DOCUMENTATION/MASTER_PROJECT_CONTEXT.md)
+- [Security Audit](https://github.com/0xrohitsen/SMS-Forward/blob/main/PROJECT_DOCUMENTATION/SECURITY_AUDIT.md)
+- [Architecture & Mind Map](https://github.com/0xrohitsen/SMS-Forward/blob/main/PROJECT_DOCUMENTATION/APP_FLOW_MINDMAP.md)

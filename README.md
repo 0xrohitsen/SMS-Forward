@@ -23,7 +23,7 @@ Forward incoming SMS and bank OTPs automatically in real time to another mobile 
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" /></a>
 </p>
 
-[Download APK](#-download--easy-setup) • [Screenshots](#-screenshots) • [Key Highlights](#-key-highlights) • [How It Works](#-how-it-works) • [Telegram Setup](#-telegram-group-setup) • [Security](#-security--privacy-architecture)
+[Official Website](https://0xrohitsen.github.io/SMS-Forward/) • [Download APK](#-download--easy-setup) • [Screenshots](#-screenshots) • [Key Highlights](#-key-highlights) • [How It Works](#-how-it-works) • [Telegram Setup](#-telegram-group-setup) • [Security](#-security--privacy-architecture)
 
 </div>
 

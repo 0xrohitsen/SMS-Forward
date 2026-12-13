@@ -31,39 +31,21 @@ Forward incoming SMS and bank OTPs automatically in real time to another mobile 
 
 ## Screenshots
 
-<div align="center">
+<p align="center">
+  <img src="docs/screenshots/02_home.png" width="255" alt="Home Dashboard" />
+  <img src="docs/screenshots/03_setup.png" width="255" alt="Setup Hub" />
+  <img src="docs/screenshots/04_forward_sms.png" width="255" alt="Forward to SMS" />
+</p>
 
-<table>
-  <tr>
-    <td align="center"><strong>Home Dashboard</strong></td>
-    <td align="center"><strong>Setup Hub</strong></td>
-    <td align="center"><strong>Forward to SMS</strong></td>
-    <td align="center"><strong>Telegram Setup</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/02_home.png" width="195" alt="SMS Forward Home Dashboard" /></td>
-    <td><img src="docs/screenshots/03_setup.png" width="195" alt="SMS Forward Setup Hub" /></td>
-    <td><img src="docs/screenshots/04_forward_sms.png" width="195" alt="Forward to SMS Screen" /></td>
-    <td><img src="docs/screenshots/05_telegram.png" width="195" alt="Telegram Forwarding Screen" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/05_telegram.png" width="255" alt="Telegram Setup" />
+  <img src="docs/screenshots/06_settings.png" width="255" alt="Settings & Theme" />
+  <img src="docs/screenshots/07_app_lock.png" width="255" alt="6-Digit App Lock" />
+</p>
 
-<table>
-  <tr>
-    <td align="center"><strong>Welcome &amp; Privacy Notice</strong></td>
-    <td align="center"><strong>Settings &amp; Theme</strong></td>
-    <td align="center"><strong>6-Digit App Lock</strong></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/01_welcome.png" width="195" alt="Welcome Screen" /></td>
-    <td><img src="docs/screenshots/06_settings.png" width="195" alt="Settings Screen" /></td>
-    <td><img src="docs/screenshots/07_app_lock.png" width="195" alt="6-Digit App Lock Screen" /></td>
-  </tr>
-</table>
-
-<sub>UI previews rendered from the app layouts using sample placeholder numbers (`+919000000002`, `-1001234567890`). Live device screenshots are blocked by `FLAG_SECURE` for your privacy.</sub>
-
-</div>
+<p align="center">
+  <img src="docs/screenshots/01_welcome.png" width="255" alt="Welcome & Privacy Notice" />
+</p>
 
 ---
 
